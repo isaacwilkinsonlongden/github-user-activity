@@ -13,6 +13,7 @@ type Repo struct {
 type Payload struct {
 	Commits []Commit `json:"commits"`
 	Action  string   `json:"action"`
+	RefType string   `json:"ref_type"`
 }
 
 type Commit struct {

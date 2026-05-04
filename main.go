@@ -35,7 +35,7 @@ func run() int {
 		return 1
 	}
 
-	// use events...
+	printEvents(events)
 
 	return 0
 }
